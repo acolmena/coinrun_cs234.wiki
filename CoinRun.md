@@ -1,6 +1,6 @@
 # Details of CoinRun Environment
 * Agent collects a reward of 10 when it collects the coin or otherwise a reward of 0
-* Level terminates when the agent dies, a coin is collected, or after 1000 timesteps.
+* Level terminates when the agent dies (caused by collision with an obstacle, which there are stationary and non-stationary obstacles in this environment), a coin is collected, or after 1000 timesteps.
 * an optimal agent takes between 50-500 timesteps to [Quantifying Generalization in Reinforcement Learning](https://alphaxiv.org/abs/1812.02341).
 * procedurally generated: each level is generated from a specific seed. There are 2^32 unique seeds.
 * Levels: 
