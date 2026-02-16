@@ -1,0 +1,13 @@
+# Details of CoinRun Environment
+* Agent collects a reward of 10 when it collects the coin or otherwise a reward of 0
+* Level terminates when the agent dies, a coin is collected, or after 1000 timesteps.
+* an optimal agent takes between 50-500 timesteps to [Quantifying Generalization in Reinforcement Learning](https://alphaxiv.org/abs/1812.02341).
+* procedurally generated 
+* agents trained in this environment exhibit substantial when trained on less than 4,000 training levels. Overfitting still occurs even when trained on 16,000 training levels. 
+
+
+# Previous Work on Generalization
+* Capability Generalization Failure:
+> * Much of the work regarding generalization in CoinRun has been related to situations where an agent fails to take useful actions when it is placed in an environment that is different from its training set. 
+* [Goal Misgeneralization](https://www.alphaxiv.org/abs/2105.14111?chatId=019c64ba-cd12-7836-b2a3-b290c2720eae)
+> - Authors of this paper note that this failure mode may be more dangerous than capability generalization failures "since an agent that capably pursues an incorrect goal can leverage its capabilities to visit arbitrarily bad states (Zhuang & Hadfield-Menell, 2021)".
