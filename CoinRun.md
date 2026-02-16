@@ -8,6 +8,9 @@
 * In the seminal paper of this environment, the agent spawns on the far left and the coin spawns on the far right (this is later changed in other papers investigating generalization within this environment).
 
 
+# Architecture
+* The authors of the seminal paper compare two CNN architectures: IMPALA-CNN and Nature-CNN baseline. 
+
 # Previous Work on Generalization
 * Capability Generalization Failure:
 > * Much of the work regarding generalization in CoinRun has been related to situations where an agent fails to take useful actions when it is placed in an environment that is different from its training set. 
