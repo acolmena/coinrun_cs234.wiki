@@ -5,7 +5,7 @@
 * procedurally generated: each level is generated from a specific seed. There are 2^32 unique seeds.
 * Levels: 
 * agents trained in this environment exhibit substantial when trained on less than 4,000 training levels. Overfitting still occurs even when trained on 16,000 training levels. 
-* In seminal paper of this environment, the agent spawns on the far left and the coin spawns on the far right (this is later changed in other papers investigating generalization within this environment).
+* In the seminal paper of this environment, the agent spawns on the far left and the coin spawns on the far right (this is later changed in other papers investigating generalization within this environment).
 
 
 # Previous Work on Generalization
