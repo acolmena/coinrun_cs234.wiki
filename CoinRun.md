@@ -2,7 +2,7 @@
 * Agent collects a reward of 10 when it collects the coin or otherwise a reward of 0
 * Level terminates when the agent dies, a coin is collected, or after 1000 timesteps.
 * an optimal agent takes between 50-500 timesteps to [Quantifying Generalization in Reinforcement Learning](https://alphaxiv.org/abs/1812.02341).
-* procedurally generated 
+* procedurally generated: each level is generated from a specific seed. There are 2^32 unique seeds.
 * agents trained in this environment exhibit substantial when trained on less than 4,000 training levels. Overfitting still occurs even when trained on 16,000 training levels. 
 
 
