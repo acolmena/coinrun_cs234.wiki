@@ -11,4 +11,4 @@
 ` docker build --platform linux/amd64 -t coinrun .`
 
 # 3) Smoke test the environment
-`docker run --rm coinrun python -m coinrun.random_agent`
+* `docker run --rm coinrun python -m coinrun.random_agent`
