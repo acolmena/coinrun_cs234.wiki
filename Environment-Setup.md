@@ -16,14 +16,13 @@
 
 # Interacting with the game manually
 ## 0) Installing brew + XQuartz
-* Use these on your Mac host:
-install Homebrew (if needed): 
+a) Use these on your Mac host: install Homebrew (if needed): 
 * `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-install XQuartzbrew
+b) install XQuartzbrew
 * `install --cask xquartz`
-launch it once
+c) launch it once
 * `open -a XQuartz`
-Optional verification:
+d) (Optional) verification:
 * `mdfind "kMDItemCFBundleIdentifier == 'org.xquartz.X11'" `
 If brew isn’t found after install, run what
 ## 1) On Mac host terminal (Darwin), enable XQuartz network X11 and restart
