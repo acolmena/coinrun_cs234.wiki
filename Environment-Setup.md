@@ -12,6 +12,7 @@
 
 ## 3) Smoke test the environment
 * `docker run --rm coinrun python -m coinrun.random_agent`
+* `docker run --platform linux/amd64 -it coinrun-image /bin/bash`
 
 
 # Interacting with the game manually
