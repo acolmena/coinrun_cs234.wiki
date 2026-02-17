@@ -1,7 +1,7 @@
 # 1) Clone repo
-a) `git clone https://github.com/openai/coinrun.git`
+* `git clone https://github.com/openai/coinrun.git`
 
-b) `cd coinrun`
+* `cd coinrun`
 
 # 2) Build image
 * (On Apple Silicon Macs, add --platform linux/amd64)
