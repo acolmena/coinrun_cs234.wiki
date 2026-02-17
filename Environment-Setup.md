@@ -1,5 +1,6 @@
 # 1) Clone repo
 `git clone https://github.com/openai/coinrun.git`
+
 `cd coinrun`
 
 # 2) Build image
