@@ -18,8 +18,8 @@
 ## 0) Installing brew + XQuartz
 a) Use these on your Mac host: install Homebrew (if needed): 
 * `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
-b) install XQuartzbrew
-* `install --cask xquartz`
+b) install XQuartz
+* `brew install --cask xquartz`
 c) launch it once
 * `open -a XQuartz`
 d) (Optional) verification:
