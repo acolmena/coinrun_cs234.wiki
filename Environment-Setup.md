@@ -18,12 +18,16 @@
 ## 0) Installing brew + XQuartz
 a) Use these on your Mac host: install Homebrew (if needed): 
 * `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+
 b) install XQuartz
 * `brew install --cask xquartz`
+
 c) launch it once
 * `open -a XQuartz`
+
 d) (Optional) verification:
 * `mdfind "kMDItemCFBundleIdentifier == 'org.xquartz.X11'" `
+
 If brew isn’t found after install, run what
 ## 1) On Mac host terminal (Darwin), enable XQuartz network X11 and restart
 * `defaults write org.xquartz.X11 nolisten_tcp -bool false`
