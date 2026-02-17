@@ -34,11 +34,11 @@ If brew isn’t found after install, run what
 * `defaults write org.xquartz.X11 enable_iglx -bool true`
 * `killall XQuartz 2>/dev/null || trueopen -a XQuartz`
 ## 2) On Mac host terminal, allow local X11 clients and verify listener
-* xhost +localhost
-* xhost +127.0.0.1
-* lsof -nP -iTCP:6000 -sTCP:LISTEN
+* `xhost +localhost`
+* ` xhost +127.0.0.1`
+* ` lsof -nP -iTCP:6000 -sTCP:LISTEN`
 ## 3) Inside Docker container, point GUI apps to host X server
-* export DISPLAY=host.docker.internal:0.0
-* export QT_X11_NO_MITSHM=1
-* export LIBGL_ALWAYS_INDIRECT=1
-* python -m coinrun.interactive
+*` export DISPLAY=host.docker.internal:0.0`
+* ` export QT_X11_NO_MITSHM=1`
+* ` export LIBGL_ALWAYS_INDIRECT=1`
+* ` python -m coinrun.interactive`
