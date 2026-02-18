@@ -15,8 +15,9 @@
 * The authors of the seminal paper compare two CNN architectures: IMPALA-CNN and Nature-CNN baseline. 
 
 # Previous Work on Generalization
-* Capability Generalization Failure:
+There are 2 main failure modes for agents in this environment:
+1. Capability Generalization Failure:
 > * Much of the work regarding generalization in CoinRun has been related to situations where an agent fails to take useful actions when it is placed in an environment that is different from its training set. 
-* [Goal Misgeneralization](https://www.alphaxiv.org/abs/2105.14111?chatId=019c64ba-cd12-7836-b2a3-b290c2720eae)
+2. [Goal Misgeneralization](https://www.alphaxiv.org/abs/2105.14111?chatId=019c64ba-cd12-7836-b2a3-b290c2720eae)
 > - Authors of this paper note that this failure mode may be more dangerous than capability generalization failures "since an agent that capably pursues an incorrect goal can leverage its capabilities to visit arbitrarily bad states (Zhuang & Hadfield-Menell, 2021)".
 > - Authors point out several strategies to 
