@@ -6,7 +6,7 @@
 * Levels: generated deterministically from seed. 
 > * Levels have difficulty from 1 to 3. 
 > * they uniformly sample over difficulties to generate new levels. 
-> * \# of sections in level, length and height of each section, and frequency of obstacles, etc. are conditioned on this difficulty setting. 
+> * Num. of sections in level, length and height of each section, and frequency of obstacles, etc. are conditioned on this difficulty setting. 
 * agents trained in this environment exhibit substantial when trained on less than 4,000 training levels. Overfitting still occurs even when trained on 16,000 training levels. 
 * In the seminal paper of this environment, the agent spawns on the far left and the coin spawns on the far right (this is later changed in other papers investigating generalization within this environment).
 
