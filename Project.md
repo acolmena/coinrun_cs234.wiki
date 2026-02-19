@@ -26,6 +26,7 @@ Using behavior cloning and offline training
 * Mixture training: Noise + Cutout
 
 2) Shift ratio ablation: 
+
 Keep shift type and severity fixed, vary the proportion of **shifted** samples in training batches. This would be one ablation PER shift type. 
 * 0% of samples shifted (clean-only)
 * 25% shifted
