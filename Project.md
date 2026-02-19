@@ -5,7 +5,7 @@ Research question:
 1. How can we improve agent generalization through ways other than training the agent on a substantial number of levels?
 
 # Our motivation:
-The authors of [Quantifying Generalization](https://www.alphaxiv.org/abs/1812.02341?chatId=019c64eb-c99a-77e8-baad-c33befaea2b9) saw significant generalization at up to 4000 levels. 
+The authors of [Quantifying Generalization](https://www.alphaxiv.org/abs/1812.02341?chatId=019c64eb-c99a-77e8-baad-c33befaea2b9) saw significant generalization at up to **4000 levels**. 
 
 // TODO: estimate the time/compute it would require to reproduce the experiments in [Quantifying Generalization](https://www.alphaxiv.org/abs/1812.02341?chatId=019c64eb-c99a-77e8-baad-c33befaea2b9)
 
