@@ -21,3 +21,4 @@ There are 2 main failure modes for agents in this environment:
 2. [Goal Misgeneralization](https://www.alphaxiv.org/abs/2105.14111?chatId=019c64ba-cd12-7836-b2a3-b290c2720eae)
 > - Authors of this paper note that this failure mode may be more dangerous than capability generalization failures "since an agent that capably pursues an incorrect goal can leverage its capabilities to visit arbitrarily bad states (Zhuang & Hadfield-Menell, 2021)".
 > - Authors point out several strategies to 
+3. [Leveraging weights signals - Predicting and improving generalizability in reinforcement learning](https://arxiv.org/html/2511.20234v1)
