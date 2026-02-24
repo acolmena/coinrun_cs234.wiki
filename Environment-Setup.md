@@ -43,3 +43,18 @@ If brew isn’t found after install, run what
 * `export QT_X11_NO_MITSHM=1`
 * `export LIBGL_ALWAYS_INDIRECT=1`
 * `python -m coinrun.interactive`
+
+
+# Setup for rendering videos
+1) Install Xvfb in the container, then run:
+* `apt-get update && apt-get install -y xvfb xauth`
+2) Add/Install packages 
+* `apt-get update && apt-get install -y \
+  xvfb \
+  libgl1-mesa-glx \
+  libgl1-mesa-dri \
+  libglu1-mesa \
+  mesa-utils`
+3) Run rendering script
+* `LIBGL_ALWAYS_SOFTWARE=1 xvfb-run -a -s "-screen 0 1024x768x24 +extension GLX +render -noreset" \
+  python -m coinrun.enjoy --restore-id <YOUR-RUN-ID> --hres`
