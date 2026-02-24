@@ -33,6 +33,8 @@ Keep shift type and severity fixed, vary the proportion of **shifted** samples i
 * 50% shifted
 * 75% shifted 
 
+3) Online training: the difference between this and behavior cloning is where the data comes from and how the model updates. The behavior cloning setting is a supervised learning setting and the data comes from a dataset of trajectories. In the online setting, we generate the data we train on as we interact with the environment. 
+
 X) Reach: 
 Inspired by this paper: [Reinforcement Learning from LLM Feedback to Counteract Goal Misgeneralization](https://www.alphaxiv.org/abs/2401.07181)
 
